@@ -1,0 +1,1 @@
+Olen ohjelmoinut kontittamiseen ja omaan MongoDBAtlas-tiliin liittyvät muutokset sisään ja tästä huolimatta dataa en saa näkyviin, koska tehtävän tekemishetkellä mqtt-brokeriin ei julkaista dataa, minkä takia sitä ei pysty tilaamaan.
